@@ -13,9 +13,14 @@ in {
     kitty
     nautilus
     telegram-desktop
+    ayugram-desktop
+    spotify
+    kdePackages.konsole
+    atlauncher
+    vinegar
     zip
     unzip
-    
+
     discord
     vscodePkgs.vscode
   ];
